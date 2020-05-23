@@ -4,3 +4,6 @@ One of more python challenges I am most proud of would be my [morse code convert
 
 ## Website
 Aside from the python challenges I have done I have also started trying out other coding languages such as HTML. I have done this by making a [website](https://kennethwong92.github.io/Index.html). This is a [link](https://github.com/Kennethwong92/kennethwong92.github.io) to the website code
+
+## Web Scraper
+I also made a website scraper that would scrape a ecomerce website that I regularly use. It finds the name of every product on the first page of new releases on the site and out puts it to a csv file where I can then see it. [Link to code](https://github.com/Kennethwong92/PythonChallenges/blob/master/ExtraChallenges/webscraper)
